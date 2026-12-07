@@ -10,6 +10,8 @@
 > 📖 [中文版本 (Chinese Version)](./README-CN.md)
 
 ---
+## Announcement
+This repository is about to be archived. As there are already many other, more mature projects available, there is no need to "reinvent the wheel." Thank you for your support during this time.
 
 ## ✨ Features
 
